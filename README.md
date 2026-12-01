@@ -32,9 +32,8 @@ I am pursuing a baccalaureate in Electrical Engineering, with an interest in emb
 
 ---
 
-### Contact & more
+### More
 
-- [**linkedin**.com/in/vitaly-vakhteev/](https://www.linkedin.com/in/vitaly-vakhteev/)
 - [**gitlab (inactive)**: gitlab.com/vitaly.v](https://gitlab.com/vitaly.v)
 
 ---
